@@ -69,12 +69,12 @@ function formatearResultado(valor) {
   const limpio = Number.parseFloat(valor.toPrecision(12));
   return String(limpio);
 }
-
 function normalizarExpresion(texto) {
   return texto
     .replaceAll("×", "*")
     .replaceAll("÷", "/")
     .replaceAll("−", "-")
+    .replaceAll("√", "sqrt")
     .replaceAll("π", "pi");
 }
 
